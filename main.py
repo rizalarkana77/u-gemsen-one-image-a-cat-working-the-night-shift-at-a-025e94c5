@@ -27,7 +27,7 @@ from pathlib import Path
 
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 EXPECTED_SIZE = (1024, 1024)
-MAX_BYTES = 1024 * 1024
+MAX_BYTES = 1024 * 1024  # competition gate: image at most 1 MiB
 HEADER_BYTES = 24  # signature + IHDR length/type + width + height
 
 
